@@ -40,7 +40,7 @@ body {
     position: absolute;
     top: 0;
     right: 0;
-    padding: 2em;
+    padding: 2em 1em;
 }
 
 span {
